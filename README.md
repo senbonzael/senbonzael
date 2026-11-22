@@ -32,7 +32,7 @@
 </div>
 <p></p>
 <div>
-<img align="center" src="assets/rest.svg" width="35" title="RestAPI"><img src="assets/empty.svg" width="8"><sub>RestAPI</sub><img src="assets/empty.svg" width="16">
+<img align="center" src="assets/rest.svg" width="35" title="RestAPI"><img src="assets/empty.svg" width="8"><sub>REST API</sub><img src="assets/empty.svg" width="16">
 <img align="center" src="assets/postman.svg" width="35" title="Postman"><img src="assets/empty.svg" width="8"><sub>Postman</sub><img src="assets/empty.svg" width="12">
 <img align="center" src="assets/chrome-devtools.svg" width="35" title="DevTools"><img src="assets/empty.svg" width="8"><sub>DevTools</sub><img src="assets/empty.svg" width="19">
 <img align="center" src="assets/atlassian-jira.svg" width="35" title="Jira"><img src="assets/empty.svg" width="8"><sub>Jira</sub><img src="assets/empty.svg" width="30">
