@@ -60,7 +60,7 @@
 
 <p><img align="top" src="assets/postman_collection.svg" alt="Postman Collection" ><img align="top" src="assets/empty.svg" width=12><b>REST API · POSTMAN</b></p>
 <p><i>Коллекция запросов для тестирования API проекта-песочницы Mythos API</i></p>
-<p><a href="https://www.postman.com/senbonzael-5782923/workspace/olympus-testing/collection/47396592-fefab562-fa06-47de-982f-22714d6947e9?action=share&source=copy-link&creator=47396592">
+<p><a href="https://github.com/senbonzael/api_postman_testing">
     <img align="top" src="https://img.shields.io/badge/Открыть_проект-536C9B?style=for-the-badge&logo=github&logoColor=white"></p>
 </a>
 <br>
